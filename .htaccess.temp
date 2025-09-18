@@ -1,0 +1,23 @@
+# Configuration Apache pour le système de gestion de stock
+
+# Activer la réécriture d'URL
+RewriteEngine On
+
+# Redirection vers index.php si aucun fichier spécifique n'est demandé
+DirectoryIndex index.php
+
+# Sécurité - Empêcher l'accès aux fichiers sensibles
+<Files ~ "^\.">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.sql$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.log$">
+    Order allow,deny
+    Deny from all
+</Files>

@@ -1,0 +1,13 @@
+# Configuration minimale pour éviter les erreurs 500
+DirectoryIndex index.php
+
+# Empêcher l'accès aux fichiers sensibles
+<Files ~ "\.sql$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.log$">
+    Order allow,deny
+    Deny from all
+</Files>
